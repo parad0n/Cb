@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Скачать</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #0f1923;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      padding: 24px;
+    }
+
+    h1 {
+      color: #e8f0fe;
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 32px;
+      letter-spacing: 0.02em;
+      text-shadow: 0 0 20px rgba(90, 172, 255, 0.15);
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      width: 100%;
+      max-width: 360px;
+    }
+
+    a {
+      text-decoration: none;
+      display: block;
+      background: linear-gradient(145deg, #1a2a3f, #141f2e);
+      border: 1px solid #1e3a5f;
+      border-radius: 20px;
+      padding: 20px 24px;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    a::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(90, 172, 255, 0.06), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    a:hover {
+      background: linear-gradient(145deg, #1f3550, #162432);
+      border-color: #3a7fd4;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(46, 107, 196, 0.25);
+    }
+
+    a:hover::before {
+      opacity: 1;
+    }
+
+    a:active {
+      transform: translateY(0);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn-title {
+      color: #6db3ff;
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn-sub {
+      color: #7a94af;
+      font-size: 0.82rem;
+      margin-top: 6px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .note {
+      color: #8aa3bb;
+      font-size: 0.75rem;
+      margin-top: 8px;
+      padding-left: 2px;
+      opacity: 0.8;
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Скачать</h1>
+  <div class="cards">
+    <a href="https://t.me/coolbrawlru" target="_blank">
+      <div class="btn-title">Telegram-канал</div>
+      <div class="btn-sub">свежие версии сразу здесь</div>
+      <div class="note">выходят раньше, чем в RuStore</div>
+    </a>
+    <a href="https://www.rustore.ru/catalog/app/com.coolbrawl" target="_blank">
+      <div class="btn-title">RuStore</div>
+      <div class="btn-sub">официальный магазин</div>
+    </a>
+  </div>
+</body>
+</html>
